@@ -1,10 +1,9 @@
-public class TrueFalseQuestion extends Question {
+public class TrueFalseQuestion extends Question { 
 
     private boolean correctAnswer;
 
     public TrueFalseQuestion(String text, boolean correctAnswer) {
         super(text);
-
         this.correctAnswer = correctAnswer;
     }
 
