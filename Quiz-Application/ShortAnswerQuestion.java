@@ -4,7 +4,6 @@ public class ShortAnswerQuestion extends Question {
 
     public ShortAnswerQuestion(String text, String correctAnswer) {
         super(text);
-
         this.correctAnswer = correctAnswer.trim();
     }
 

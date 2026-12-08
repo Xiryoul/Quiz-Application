@@ -31,7 +31,6 @@ public class QuizManage {
 
         for (int i = 0; i < questions.size() && i < answers.length; i++) {
             Question question = questions.get(i);
-
             String studentAnswer = answers[i];
 
             if (question.checkAnswer(studentAnswer)) {
